@@ -1,0 +1,67 @@
+{
+  "name": "Booking",
+  "type": "object",
+  "properties": {
+    "court_id": {
+      "type": "string",
+      "description": "ID of the booked court"
+    },
+    "court_name": {
+      "type": "string",
+      "description": "Name of the court"
+    },
+    "sport": {
+      "type": "string",
+      "enum": [
+        "tennis",
+        "padel",
+        "sand_volleyball",
+        "soccer_7"
+      ],
+      "description": "Sport type"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Booking date"
+    },
+    "time_slot": {
+      "type": "string",
+      "description": "Time slot (e.g. 09:00 - 10:00)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "confirmed",
+        "cancelled",
+        "completed"
+      ],
+      "default": "confirmed",
+      "description": "Booking status"
+    },
+    "opponent_name": {
+      "type": "string",
+      "description": "Name of the opponent/team"
+    },
+    "result": {
+      "type": "string",
+      "description": "Match result (e.g. Won 6-3, 6-4)"
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "free",
+        "paid",
+        "pending"
+      ],
+      "default": "free"
+    }
+  },
+  "required": [
+    "court_id",
+    "court_name",
+    "sport",
+    "date",
+    "time_slot"
+  ]
+}

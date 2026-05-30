@@ -1,0 +1,46 @@
+{
+  "name": "Court",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the court"
+    },
+    "sport": {
+      "type": "string",
+      "enum": [
+        "tennis",
+        "padel",
+        "sand_volleyball",
+        "soccer_7"
+      ],
+      "description": "Sport type"
+    },
+    "location": {
+      "type": "string",
+      "description": "Location/address of the court"
+    },
+    "is_free": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether the court is free (government facility)"
+    },
+    "price_per_hour": {
+      "type": "number",
+      "default": 0,
+      "description": "Price per hour in dollars"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Image URL for the court"
+    },
+    "surface": {
+      "type": "string",
+      "description": "Court surface type (e.g. clay, grass, synthetic)"
+    }
+  },
+  "required": [
+    "name",
+    "sport"
+  ]
+}
